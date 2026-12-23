@@ -5,20 +5,20 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=e3b341&center=true&vCenter=true&width=685&height=44&lines=Full-Stack%20Software%20Engineer;Building%20Web%20Apps%2C%20APIs%20%26%20AI%20Tools;TypeScript%20%E2%80%A2%20React%20%E2%80%A2%20Python%20%E2%80%A2%20PostgreSQL" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=e3b341&center=true&vCenter=true&width=685&height=44&lines=Full-Stack%20Software%20Engineer;Building%20Web%20Apps%2C%20APIs%20%26%20AI%20Tools;TypeScript%2C%20React%2C%20Python%2C%20PostgreSQL" alt="Typing headlines" />
 </p>
 
-### 🚀 About Me
+### About Me
 
-I'm a Full-Stack Software Engineer who loves building things from the ground up—from full-stack web apps and 3D browser tools to automated data pipelines and backend APIs. Lately, I've been shipping AI-powered discovery apps, interactive 3D room planners, and scalable web portals with React, TypeScript, Node.js, and Python.
+I'm a Full-Stack Software Engineer who enjoys building things from the ground up, from web applications and backend APIs to 3D browser tools and automated data pipelines. Most of my recent work uses React, TypeScript, Node.js, and Python.
 
-### 🔥 What I've Built
+### What I've Built
 
-- **[WatchIt](https://watch-it-rn.vercel.app/)** — AI-powered movie & TV discovery PWA with conversational recommendations, swipe deck, and real-time collaborative Movie Night matching *(React, TypeScript, Node.js, PostgreSQL)*
-- **Renovix** — Browser-based 3D room planner with custom 2D-to-3D floorplan conversion and photo-to-3D room generation via Gemini Vision *(React, Three.js, FastAPI)*
-- **[APEX](https://apex-brackets.vercel.app/)** — Automotive spec database and comparison platform for 130+ vehicles with a saved Garage and 16-car taste-profile bracket *(React, TypeScript, Zustand, Recharts)*
+- **[WatchIt](https://watch-it-rn.vercel.app/)**: AI-powered movie and TV discovery PWA with conversational recommendations, a swipe deck, and real-time collaborative Movie Night matching *(React, TypeScript, Node.js, PostgreSQL)*
+- **Renovix**: Browser-based 3D room planner with custom 2D-to-3D floorplan conversion and photo-to-3D room generation via Gemini Vision *(React, Three.js, FastAPI)*
+- **[APEX](https://apex-brackets.vercel.app/)**: Automotive spec database and comparison platform for 130+ vehicles with a saved Garage and 16-car taste-profile bracket *(React, TypeScript, Zustand, Recharts)*
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -54,20 +54,20 @@ I'm a Full-Stack Software Engineer who loves building things from the ground up�
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
-### 🔗 Connect With Me
+### Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/muhammad-abdullah-asim-a52382311/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:abdullah333asim@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Abdullah333Asim&layout=compact&theme=tokyonight&title_color=e36209&icon_color=e36209&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
-### 📈 Contribution Graph
+### Contribution Graph
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah333Asim&bg_color=00000000&color=e36209&line=e36209&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
