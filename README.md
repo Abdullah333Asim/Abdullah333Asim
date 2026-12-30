@@ -14,7 +14,7 @@ I'm a Full-Stack Software Engineer who enjoys building things from the ground up
 
 ### What I've Built
 
-- **[WatchIt](https://watch-it-rn.vercel.app/)**: AI-powered movie and TV discovery PWA with conversational recommendations, a swipe deck, and real-time collaborative Movie Night matching *(React, TypeScript, Node.js, PostgreSQL)*
+- **[WatchIt](https://watch-it.dev)**: AI-powered movie and TV discovery PWA with conversational recommendations, a swipe deck, and real-time collaborative Movie Night matching *(React, TypeScript, Node.js, PostgreSQL)*
 - **Renovix**: Browser-based 3D room planner with custom 2D-to-3D floorplan conversion and photo-to-3D room generation via Gemini Vision *(React, Three.js, FastAPI)*
 - **[APEX](https://apex-brackets.vercel.app/)**: Automotive spec database and comparison platform for 130+ vehicles with a saved Garage and 16-car taste-profile bracket *(React, TypeScript, Zustand, Recharts)*
 
